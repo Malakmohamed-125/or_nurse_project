@@ -30,6 +30,14 @@
 
 ![simulation_2](images/simulation_2.png)
 
+### 7. triage.py
+
+Comparison of FIFO (first come, first served) with triage (urgent patients first).
+
+![Triage results, rows 1-20](images/triage_output.png)
+
+![Triage results, rows 18-36](images/triage_output2.png)
+
 ## Figures
 
 ### 1. demand_vs_staffing.png
@@ -130,4 +138,49 @@ Morning within 10 (%)                     39.1                   80.3           
 Afternoon within 10 (%)                   33.3                   45.4                      84.5                  86.0
 Night within 10 (%)                       43.6                   47.9                      89.9                  89.9
 Process finished with exit code 0
+```
+
+### 4. triage.py
+
+```text
+> python triage.py
+Assumed urgent share: 30%  |  20 runs x 200 days
+
+                    Plan   Patients             Measure  FIFO  Triage  Change
+   Baseline / IP (1-1-1)        All     Mean wait (min)  94.1    94.1     0.0
+   Baseline / IP (1-1-1)        All 95th pct wait (min) 340.2   384.6    44.4
+   Baseline / IP (1-1-1)        All   Within 10 min (%)  39.2    39.9     0.7
+   Baseline / IP (1-1-1)     urgent     Mean wait (min)  94.7    43.9   -50.8
+   Baseline / IP (1-1-1)     urgent 95th pct wait (min) 343.2   130.8  -212.4
+   Baseline / IP (1-1-1)     urgent   Within 10 min (%)  38.5    40.9     2.4
+   Baseline / IP (1-1-1) non-urgent     Mean wait (min)  93.8   115.4    21.6
+   Baseline / IP (1-1-1) non-urgent 95th pct wait (min) 339.6   443.0   103.4
+   Baseline / IP (1-1-1) non-urgent   Within 10 min (%)  39.5    39.5     0.0
+   10-30% margin (2-1-1)        All     Mean wait (min)  47.2    47.2     0.0
+   10-30% margin (2-1-1)        All 95th pct wait (min) 219.4   231.8    12.4
+   10-30% margin (2-1-1)        All   Within 10 min (%)  58.9    59.3     0.4
+   10-30% margin (2-1-1)     urgent     Mean wait (min)  47.3    27.2   -20.1
+   10-30% margin (2-1-1)     urgent 95th pct wait (min) 216.8   106.2  -110.6
+   10-30% margin (2-1-1)     urgent   Within 10 min (%)  58.4    60.0     1.6
+   10-30% margin (2-1-1) non-urgent     Mean wait (min)  47.2    55.8     8.6
+   10-30% margin (2-1-1) non-urgent 95th pct wait (min) 220.9   272.4    51.5
+   10-30% margin (2-1-1) non-urgent   Within 10 min (%)  59.1    59.1     0.0
+Minimum 2 nurses (2-2-2)        All     Mean wait (min)   8.2     8.2     0.0
+Minimum 2 nurses (2-2-2)        All 95th pct wait (min)  65.2    64.7    -0.5
+Minimum 2 nurses (2-2-2)        All   Within 10 min (%)  85.7    85.9     0.2
+Minimum 2 nurses (2-2-2)     urgent     Mean wait (min)   7.9     6.0    -1.9
+Minimum 2 nurses (2-2-2)     urgent 95th pct wait (min)  62.4    48.7   -13.7
+Minimum 2 nurses (2-2-2)     urgent   Within 10 min (%)  86.0    86.7     0.7
+Minimum 2 nurses (2-2-2) non-urgent     Mean wait (min)   8.3     9.1     0.8
+Minimum 2 nurses (2-2-2) non-urgent 95th pct wait (min)  65.9    70.1     4.2
+Minimum 2 nurses (2-2-2) non-urgent   Within 10 min (%)  85.5    85.5     0.0
+    Poisson 95th (3-2-2)        All     Mean wait (min)   4.7     4.7     0.0
+    Poisson 95th (3-2-2)        All 95th pct wait (min)  42.1    40.3    -1.8
+    Poisson 95th (3-2-2)        All   Within 10 min (%)  91.0    91.1     0.1
+    Poisson 95th (3-2-2)     urgent     Mean wait (min)   4.5     3.7    -0.8
+    Poisson 95th (3-2-2)     urgent 95th pct wait (min)  38.0    30.9    -7.1
+    Poisson 95th (3-2-2)     urgent   Within 10 min (%)  91.3    91.7     0.4
+    Poisson 95th (3-2-2) non-urgent     Mean wait (min)   4.8     5.2     0.4
+    Poisson 95th (3-2-2) non-urgent 95th pct wait (min)  42.6    44.2     1.6
+    Poisson 95th (3-2-2) non-urgent   Within 10 min (%)  90.9    90.9     0.0
 ```
