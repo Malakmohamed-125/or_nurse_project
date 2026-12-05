@@ -1,0 +1,9 @@
+Scenario,Morning,Afternoon,Night,Total/day,Avg utilization
+"IP, mean demand",1,1,1,3,0.62
+"IP, +10% margin",2,1,1,4,0.57
+"IP, +20% margin",2,1,1,4,0.62
+"IP, +30% margin",2,1,1,4,0.67
+"IP, +50% margin",2,2,2,6,0.47
+"IP, Poisson 80th pct",2,2,2,6,0.58
+"IP, Poisson 90th pct",2,2,2,6,0.7
+"IP, Poisson 95th pct",3,2,2,7,0.81

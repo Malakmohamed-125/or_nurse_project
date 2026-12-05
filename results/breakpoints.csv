@@ -1,0 +1,4 @@
+Shift,Peak need,Demand x at which 1 nurse stops being enough
+Morning (8-14),0.96,1.04
+Afternoon (14-20),0.73,1.37
+Night (20-8),0.73,1.37
